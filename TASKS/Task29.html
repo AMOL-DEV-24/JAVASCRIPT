@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <img src="../../CSS/ASSETS/IMAGES/mountaineering-g2500abab1_640.jpg" alt="" id="img1" >
+    <button onclick="shoImg()">Show Img</button>
+    <script>
+        let img = document.getElementById("img1");
+        function shoImg(){
+            img.style.width="500px";
+            img.style.height="500px";
+            img.style.display="block";
+        }
+    </script>
+</body>
+</html>
